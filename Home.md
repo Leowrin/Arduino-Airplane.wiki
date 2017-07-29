@@ -10,7 +10,7 @@ Letters corresponds to specific data :
 
 
 Tx is the remote control Arduino.
-Rx is the controlled Arduino, or basically the airplane.
+Rx is the controlled Arduino, or basically the [airplane](https://github.com/Leowrin/Drone/wiki/Airplane).
 
 If a variable starts upper case, it's defined at the beginning of the code and is recurrent.
 
