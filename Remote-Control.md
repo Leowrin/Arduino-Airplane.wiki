@@ -1,6 +1,6 @@
 - A: Pitch (Joystick 1) - A0
-- B: Left Aileron (Joystick 2) - A1
-- C: Right Aileron (Joystick 2) - A1
+- B: Left Aileron (Joystick 1) - A1
+- C: (Right Aileron (Joystick 1) - A1)
 - D: Yaw (Linear Potentiometer) - A3
-- E: RESC (Potentiometer) - A6
-- F: LESC (Potentiometer) - A7 
+- E: RESC (Potentiometer 1) - A6
+- F: LESC (Potentiometer 2) - A7 
