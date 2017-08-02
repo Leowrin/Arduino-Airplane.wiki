@@ -1,5 +1,5 @@
 
-
+/Users/leodana/Downloads/DRONE_Schema.pdf
 - A: Pitch - D3
 - B: Left Aileron - D9
 - C: Right Aileron - D10 
