@@ -1,4 +1,4 @@
-
+![](https://www.github.com/Leowrin/Drone/Arduino Code/Arduino_RX/Rx Diagram.pdf)
 
 - A: Pitch - D3
 - B: Left Aileron - D9
