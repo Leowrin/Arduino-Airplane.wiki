@@ -1,4 +1,4 @@
-![](https://github.com/Leowrin/Drone/blob/master/Arduino%20Code/Arduino_RX/Rx%20Diagram.pdf)
+![](https://github.com/Leowrin/Drone/Arduino20%Code/Arduino_RX/Rx Diagram.pdf)
 
 
 - A: Pitch - D3
