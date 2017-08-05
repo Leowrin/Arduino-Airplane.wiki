@@ -1,4 +1,4 @@
-![Rx_Diagram.pdf](https://github.com/Leowrin/Drone/blob/master/Arduino_Code/Arduino_RX/Rx_Diagram.pdf)
+Rx_Diagram.pdf : ![Rx_Diagram.pdf](https://github.com/Leowrin/Drone/blob/master/Arduino_Code/Arduino_RX/Rx_Diagram.pdf)
 
 
 - A: Pitch - D3
